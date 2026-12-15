@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111a17">
+    <meta name="description" content="A birthday celebration for someone truly remarkable.">
+    <title>A Birthday Toast | A celebration for you</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="celebration" id="celebration">
+      <div class="ambient ambient-one" aria-hidden="true"></div>
+      <div class="ambient ambient-two" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+
+      <header class="topbar">
+        <a class="wordmark" href="#home" aria-label="A Birthday Toast home">
+          <span class="wordmark-icon" aria-hidden="true">✳</span>
+          <span>THE BIRTHDAY CLUB</span>
+        </a>
+        <p class="occasion">A DAY WORTH CELEBRATING</p>
+        <p class="page-count" aria-live="polite"><span id="step-number">01</span><span class="count-divider">/</span>04</p>
+      </header>
+
+      <section class="scene scene-active" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span>THE BIG DAY IS HERE!<span class="eyebrow-line"></span></p>
+          <p class="intro">Good times, great memories, and one very good reason to have cake.</p>
+          <h1 id="hero-title">Happy<br><em>Birthday!</em></h1>
+          <p class="hero-subtitle">Another year of adventures looks good on you.</p>
+          <button class="button button-primary" type="button" data-next>
+            <span>Let’s celebrate</span>
+            <span class="button-arrow" aria-hidden="true">→</span>
+          </button>
+          <p class="signature">P.S. Cake calories don’t count today.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-photo">
+            <img src="images/birthday-bike.png" alt="">
+            <span class="photo-sticker">BIRTHDAY<br>LEGEND <span aria-hidden="true">✦</span></span>
+          </div>
+          <span class="hero-doodle doodle-one" aria-hidden="true">✳</span>
+          <span class="hero-doodle doodle-two" aria-hidden="true">✦</span>
+          <span class="hero-doodle doodle-three" aria-hidden="true">★</span>
+        </div>
+      </section>
+
+      <section class="scene album-scene" id="note" aria-labelledby="note-title" hidden>
+        <div class="album-content">
+          <div class="album-heading">
+            <p class="eyebrow"><span class="eyebrow-line"></span>A FEW OF OUR FAVOURITE MOMENTS<span class="eyebrow-line"></span></p>
+            <h2 id="note-title">The good times<br><em>look good on you.</em></h2>
+            <p class="album-intro">Every adventure is better with you in the picture.</p>
+          </div>
+          <div class="photo-grid">
+            <figure class="memory-card memory-tall">
+              <img src="images/birthday-bike.png" alt="Birthday star sitting on his motorcycle">
+              <figcaption>The open road suits you</figcaption>
+            </figure>
+            <figure class="memory-card">
+              <img src="images/birthday-hills.png" alt="A sunny day out overlooking the hills">
+              <figcaption>Always up for a view</figcaption>
+            </figure>
+            <figure class="memory-card">
+              <img src="images/birthday-night.png" alt="A peaceful evening by the water">
+              <figcaption>Making evenings memorable</figcaption>
+            </figure>
+            <figure class="memory-card">
+              <img src="images/birthday-trail.png" alt="An adventure in the hills">
+              <figcaption>Adventure looks good on you</figcaption>
+            </figure>
+            <figure class="memory-card">
+              <img src="images/birthday-mountains.png" alt="Taking in a spectacular mountain landscape">
+              <figcaption>More mountain air, please</figcaption>
+            </figure>
+            <figure class="memory-card">
+              <img src="images/birthday-cafe.png" alt="Taking a break at a sunny seaside café">
+              <figcaption>And a well-earned coffee</figcaption>
+            </figure>
+          </div>
+          <div class="album-footer">
+            <p>More memories to make. More cake to eat.</p>
+            <button class="button button-primary" type="button" data-next>
+              <span>On to the cake!</span>
+              <span class="button-arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene finale-scene" id="finale" aria-labelledby="finale-title" hidden>
+        <div class="finale-content">
+          <div class="finale-sparkle" aria-hidden="true">✳</div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>MAKE A WISH!<span class="eyebrow-line"></span></p>
+          <h2 id="finale-title">First, pop<br><em>a few balloons.</em></h2>
+          <p class="finale-message">Tap each balloon to pop it. The cake is up next!</p>
+          <div class="party-balloons" aria-label="Pop the birthday balloons">
+            <button class="balloon balloon-gold" type="button" aria-label="Pop gold balloon"><span>★</span></button>
+            <button class="balloon balloon-coral" type="button" aria-label="Pop coral balloon"><span>✦</span></button>
+            <button class="balloon balloon-sage" type="button" aria-label="Pop sage balloon"><span>✳</span></button>
+            <button class="balloon balloon-blue" type="button" aria-label="Pop blue balloon"><span>★</span></button>
+            <button class="balloon balloon-orange" type="button" aria-label="Pop orange balloon"><span>✦</span></button>
+          </div>
+          <p class="wish-message" id="balloon-message" aria-live="polite"></p>
+          <button class="button button-primary balloon-next" id="balloon-next" type="button" data-next disabled>
+            <span>Next up: cake time!</span>
+            <span class="button-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+        <div class="confetti" aria-hidden="true"></div>
+      </section>
+
+      <section class="scene cake-scene" id="cake" aria-labelledby="cake-title" hidden>
+        <div class="cake-content">
+          <div class="finale-sparkle" aria-hidden="true">✳</div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>THE BEST PART<span class="eyebrow-line"></span></p>
+          <h2 id="cake-title">Okay, now<br><em>for the cake!</em></h2>
+          <p class="finale-message">Make a wish, take a deep breath, and blow out those candles.</p>
+          <div class="birthday-cake" aria-label="A birthday cake with three candles">
+            <span class="candle candle-one"><i></i></span>
+            <span class="candle candle-two"><i></i></span>
+            <span class="candle candle-three"><i></i></span>
+            <div class="cake-top"><span>✦</span></div>
+            <div class="cake-body"><span>HAPPY BIRTHDAY</span><i>✳</i></div>
+            <div class="cake-plate"></div>
+          </div>
+          <p class="wish-message" id="cake-wish-message" aria-live="polite"></p>
+          <button class="button button-primary wish-button" type="button" data-wish>
+            <span>Make a wish &amp; blow!</span>
+            <span class="button-arrow" aria-hidden="true">✦</span>
+          </button>
+          <button class="replay-link" type="button" data-restart>↺ &nbsp; Start the party again</button>
+        </div>
+        <div class="confetti" aria-hidden="true"></div>
+      </section>
+
+      <footer class="footer">
+        <span>CAKE FIRST. QUESTIONS LATER.</span>
+        <span class="footer-star" aria-hidden="true">✳</span>
+        <span>MADE WITH LOVE &amp; A LITTLE MISCHIEF</span>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
